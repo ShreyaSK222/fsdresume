@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #8ba8d0;
+    padding: 40px;
+}
+
+/* MAIN CONTAINER */
+.resume-container {
+    display: flex;
+    width: 950px;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* LEFT SECTION - BLUE GRADIENT */
+.left-section {
+    width: 35%;
+    background: linear-gradient(180deg, #071e2f, #1f73b3, #13517e);
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+    border-radius: 50%;
+    padding: 5px;
+
+    /* TRUE GRADIENT BORDER */
+    border: 4px solid transparent;
+    background: linear-gradient(135deg, #ffd369, #ffb347) border-box;
+
+    mask: 
+        linear-gradient(#fff 0 0) padding-box, 
+        linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* PROFILE IMAGE */
+.profile-pic img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: transparent !important;
+}
+
+/* NAME & ROLE */
+.name {
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.name span {
+    font-weight: 300;
+}
+
+.role {
+    font-size: 14px;
+    color: #e0e0e0;
+    margin-top: 4px;
+}
+
+/* LEFT SECTION TITLES */
+.section {
+    margin-top: 40px;
+    text-align: left;
+}
+
+.section h2 {
+    color: #ffd369;
+    font-size: 19px;
+    border-left: 4px solid #ffd369;
+    padding-left: 10px;
+    margin-bottom: 12px;
+}
+
+.section ul {
+    list-style: none;
+}
+
+.section ul li {
+    padding: 6px 0;
+    color: #ececec;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* RIGHT SECTION */
+.right-section {
+    width: 65%;
+    padding: 50px;
+}
+
+.right-section h2 {
+    font-size: 22px;
+    color: #222;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.right-section p,
+.right-section ul li {
+    font-size: 15px;
+    line-height: 24px;
+    color: #333;
+}
+
+.edu-item {
+    margin-bottom: 23px;
+}
+
+.edu-item h3 {
+    font-size: 17px;
+    color: #111;
+    margin-bottom: 4px;
+}
+
+.light {
+    color: gray;
+    font-size: 13px;
+}
